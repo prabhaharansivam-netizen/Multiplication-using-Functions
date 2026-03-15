@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Multiplication Using Functions </title>
+    </head>
+    <body>
+        
+        Factor 1
+        <input type="number" id="num1"> 
+
+        Factor 2
+        <input type="number" id="num2">
+        
+        <button onclick="multiplyNos()"> Multiply</button>
+        <p id="result"></p>
+
+        <script>
+            function multiply(a,b) {
+                return a * b;
+            }
+            function multiplyNos() {
+                let num1 = document.getElementById("num1").value;
+                let num2 = document.getElementById("num2").value;
+
+                let answer = multiply(num1, num2);
+
+                document.getElementById("result").innerHTML = answer;
+            }
+        </script>
+    </body>
+</html>
